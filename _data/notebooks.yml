@@ -6,6 +6,12 @@
 #  See ADDING-POSTS.md for the full how-to.
 # =============================================================
 
+- title: "Introduction to CMA-ES"
+  date: 2026-12-03
+  description: "An introductory and visualization notebook to understand the core concepts of Covariance Matrix Adaptation Evolution Strategy (CMA-ES). The notebook is based on The CMA Evolution Strategy: A Tutorial by Nikolaus Hansen."
+  url: /notebooks/cma-es.html
+  tags: [optimization, pluto, evolutionary computation, math]
+
 - title: "What I learned from How to Take Smart Notes"
   date: 2026-10-19
   description: "Some takeaway notes on How to Take Smart Notes by Sönke Ahrens, which introduces the Zettelkasten system."
